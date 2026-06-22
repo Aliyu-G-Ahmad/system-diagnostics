@@ -1,0 +1,10 @@
+# Dependencies
+node_modules/
+# Generated logs (do not commit run artefacts)
+*.log
+# Environment files
+.env
+# macOS / Windows / editor noise
+.DS_Store
+Thumbs.db
+.vscode/

@@ -1,0 +1,6 @@
+{
+"scripts": {
+"start": "node diagnostics.js --label default",
+"report": "node diagnostics.js"
+}
+}
